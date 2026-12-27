@@ -1,8 +1,9 @@
-Better Keyboard
-Copyright (C) 2026 Ryan Specter. GPL-3.0-only.
+Copyright (C) Ryan Specter
 
-Better Keyboard was made for RepriseOS by Iridium and vPod. All RepriseOS
-extensions made by Iridium and vPod are credited to Ryan Specter.
+GPL-3.0-only. Provided as is, without warranty of any kind.
 
-ipod_page.c and ipod_page.h come from the RepriseOS extensions shared
-library, Copyright (C) lgreitis and RepriseOS contributors, GPL-3.0-only.
+Source: github.com/ryan-specter/better-keyboard
+
+ipod_page.c and ipod_page.h come from the RepriseOS extensions shared library by lgreitis and RepriseOS contributors.
+
+The licence texts are in the LICENSE file.

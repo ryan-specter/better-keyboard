@@ -37,4 +37,4 @@ Iridium and vPod are credited to Ryan Specter.
 
 ## License
 
-GPL-3.0-only. See `COPYING` and `NOTICE`.
+GPL-3.0-only. See `LICENSE` and `NOTICE`.

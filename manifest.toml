@@ -1,7 +1,7 @@
 id = "better-keyboard"
 name = "Better Keyboard"
 description = "Turn the wheel to choose a character and press Center to type it. Play/Pause changes between letters and numbers with signs. Next types a space. Previous deletes; hold it to delete everything. Menu closes the keyboard."
-version = "1.0.1"
+version = "1.0.2"
 author = "Ryan Specter"
 license = "GPL-3.0-only"
 repository = "https://github.com/ryan-specter/better-keyboard"
