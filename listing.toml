@@ -1,0 +1,6 @@
+details = "Adds the missing numbers and symbols to the iPod's own keyboard in Music search and other pages, making songs such as Toots and the Maytals' \"54-46 Was My Number\" faster to find. Play/Pause changes set, Next types a space, Previous deletes and Menu closes the keyboard."
+author_handle = "ryan-specter"
+
+[[screenshots]]
+file = "screenshots/signs.png"
+alt = "Music > Search with digits and signs on the keyboard."
